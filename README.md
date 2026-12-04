@@ -168,9 +168,9 @@ Simranjit Kaur
 
 Power BI Developer
 
-LinkedIn - Simranjit Kaur
+LinkedIn - Simranjit Kaur (https://linkedin.openinapp.co/simranjitkaur)
 
-Youtube - Simranjit Kaur
+Youtube - Simranjit Kaur (https://www.youtube.com/channel/UCZsyXfWv5bw3zMkccFOTZrg)
 
 E-Mail - simranjk.677@gmail.com
 
